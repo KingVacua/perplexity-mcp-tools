@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: perplexity-mcp-tools
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    autoDeploy: true
